@@ -1,5 +1,5 @@
 {
-  "name": "pulsemcp-server",
+  "name": "@iflow-mcp/pulsemcp-server",
   "version": "0.1.2",
   "description": "A Model Context Protocol server",
   "private": false,
